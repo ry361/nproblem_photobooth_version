@@ -1,0 +1,41 @@
+{
+  "qb": {
+    "photobooth": {
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        { "text": "Initial release." }
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  },
+  "qbox": {
+    "photobooth": {
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        { "text": "Initial release." }
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  },
+  "esx": {
+    "photobooth": {
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        { "text": "Initial release." }
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  }
+}
